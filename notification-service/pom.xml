@@ -44,18 +44,17 @@
 		    <artifactId>spring-boot-starter-webclient</artifactId>
 		</dependency>
 		  <!-- Remove Spring Boot default logging (Logback) -->
-	    <dependency>
+	   <!-- <dependency>
 	        <groupId>org.springframework.boot</groupId>
 	        <artifactId>spring-boot-starter-logging</artifactId>
 	        <scope>provided</scope>
 	    </dependency>
 	
-	    <!-- Add Log4j2 -->
 	    <dependency>
 	        <groupId>org.springframework.boot</groupId>
 	        <artifactId>spring-boot-starter-log4j2</artifactId>
-	    </dependency>
-	</dependencies>
+	    </dependency> -->
+	</dependencies> 
 
 	<build>
 		<plugins>
